@@ -1,0 +1,1236 @@
+.app {
+  width: 877px;
+  height: 2372px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9fafb;
+}
+
+.app .section {
+  height: 336px;
+  margin-top: 72px;
+  padding: 80px 0px 0px;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 24, 40, 1) 0%,
+    rgba(54, 65, 83, 1) 100%
+  );
+  display: flex;
+  width: 877px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.app .container {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 176px;
+}
+
+.app .heading {
+  top: 0;
+  left: 24px;
+  width: 829px;
+  height: 48px;
+  position: absolute;
+  display: flex;
+}
+
+.app .text-wrapper {
+  margin-top: -3px;
+  width: 707px;
+  height: 48px;
+  margin-left: 61.7px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 48px;
+  white-space: nowrap;
+}
+
+.app .paragraph {
+  display: flex;
+  width: 829px;
+  height: 32px;
+  align-items: flex-start;
+  position: absolute;
+  top: 64px;
+  left: 24px;
+}
+
+.app .div {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #d1d5dc;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 32px;
+}
+
+.app .button {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute;
+  top: 128px;
+  left: 369px;
+  width: 140px;
+  height: 48px;
+  background-color: #ffffff;
+  display: flex;
+  border-radius: 10px;
+}
+
+.app .text-wrapper-2 {
+  margin-top: 10px;
+  width: 79px;
+  height: 24px;
+  margin-left: 31px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.app .section-2 {
+  height: 1827.5px;
+  gap: 32px;
+  padding: 48px 24px 0px;
+  display: flex;
+  width: 877px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.app .div-wrapper {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 36px;
+}
+
+.app .text-wrapper-3 {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.app .container-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1663.5px;
+}
+
+.app .product-card {
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 402.5px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f3f4f6;
+}
+
+.app .image-with-fallback {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-3.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .container-3 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 136px;
+}
+
+.app .paragraph-2 {
+  display: flex;
+  width: 370px;
+  height: 20px;
+  align-items: flex-start;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.app .text-wrapper-4 {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #6a7282;
+  font-size: 14px;
+  letter-spacing: 0.35px;
+  line-height: 20px;
+}
+
+.app .heading-2 {
+  top: 40px;
+  left: 16px;
+  width: 370px;
+  height: 28px;
+  position: absolute;
+  display: flex;
+}
+
+.app .text-wrapper-5 {
+  margin-top: -1px;
+  width: 205px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .container-4 {
+  display: flex;
+  width: 370px;
+  height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  top: 80px;
+  left: 16px;
+}
+
+.app .text {
+  display: flex;
+  width: 62.95px;
+  height: 28px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.app .text-wrapper-6 {
+  margin-right: -9.05px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .button-2 {
+  all: unset;
+  box-sizing: border-box;
+  width: 86.03px;
+  height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 0px 16px;
+  position: relative;
+  background-color: #101828;
+  display: flex;
+  border-radius: 10px;
+}
+
+.app .icon {
+  position: relative;
+  width: 16px;
+  height: 16px;
+}
+
+.app .vector {
+  position: absolute;
+  width: 75.00%;
+  height: 20.83%;
+  top: 79.17%;
+  left: 25.00%;
+}
+
+.app .img {
+  position: absolute;
+  width: 29.17%;
+  height: 20.83%;
+  top: 79.17%;
+  left: 70.83%;
+}
+
+.app .vector-2 {
+  position: absolute;
+  width: 95.62%;
+  height: 95.62%;
+  top: 4.38%;
+  left: 4.38%;
+}
+
+.app .text-2 {
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  height: 24px;
+}
+
+.app .text-wrapper-7 {
+  position: absolute;
+  top: -2px;
+  left: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.app .product-card-2 {
+  top: 0;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-5.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-8 {
+  margin-top: -1px;
+  width: 120px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-3 {
+  display: flex;
+  width: 74.47px;
+  height: 28px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.app .text-wrapper-9 {
+  margin-right: -6.53px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-3 {
+  position: absolute;
+  width: 95.63%;
+  height: 95.62%;
+  top: 4.38%;
+  left: 4.37%;
+}
+
+.app .product-card-3 {
+  top: 562px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-3 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-2.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-10 {
+  margin-top: -1px;
+  width: 188px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-wrapper-11 {
+  margin-right: -8.05px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .product-card-4 {
+  top: 562px;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-4 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-12 {
+  margin-top: -1px;
+  width: 122px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .product-card-5 {
+  top: 1125px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-5 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-13 {
+  margin-top: -1px;
+  width: 203px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-wrapper-14 {
+  margin-right: -7.53px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-4 {
+  position: absolute;
+  width: 95.62%;
+  height: 95.63%;
+  top: 4.37%;
+  left: 4.38%;
+}
+
+.app .product-card-6 {
+  top: 1125px;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-6 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-4.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-15 {
+  margin-top: -1px;
+  width: 173px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-5 {
+  position: absolute;
+  width: 95.63%;
+  height: 95.63%;
+  top: 4.37%;
+  left: 4.37%;
+}
+
+.app .paragraph-3 {
+  margin-left: 24px;
+  width: 829px;
+  margin-top: 80px;
+  display: flex;
+  background-color: #101828;
+}
+
+.app .p {
+  margin-top: -2px;
+  width: 347px;
+  height: 24px;
+  margin-left: 241.5px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #99a1af;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+/* =============================================
+   Original style.css content injected below
+   ============================================= */
+
+.app {
+  width: 877px;
+  height: 2372px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9fafb;
+}
+
+.app .section {
+  height: 336px;
+  margin-top: 72px;
+  padding: 80px 0px 0px;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 24, 40, 1) 0%,
+    rgba(54, 65, 83, 1) 100%
+  );
+  display: flex;
+  width: 877px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.app .container {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 176px;
+}
+
+.app .heading {
+  top: 0;
+  left: 24px;
+  width: 829px;
+  height: 48px;
+  position: absolute;
+  display: flex;
+}
+
+.app .text-wrapper {
+  margin-top: -3px;
+  width: 707px;
+  height: 48px;
+  margin-left: 61.7px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 48px;
+  white-space: nowrap;
+}
+
+.app .paragraph {
+  display: flex;
+  width: 829px;
+  height: 32px;
+  align-items: flex-start;
+  position: absolute;
+  top: 64px;
+  left: 24px;
+}
+
+.app .div {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #d1d5dc;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 32px;
+}
+
+.app .button {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute;
+  top: 128px;
+  left: 369px;
+  width: 140px;
+  height: 48px;
+  background-color: #ffffff;
+  display: flex;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.app .text-wrapper-2 {
+  margin-top: 10px;
+  width: 79px;
+  height: 24px;
+  margin-left: 31px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.app .section-2 {
+  height: 1827.5px;
+  gap: 32px;
+  padding: 48px 24px 0px;
+  display: flex;
+  width: 877px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.app .div-wrapper {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 36px;
+}
+
+.app .text-wrapper-3 {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.app .container-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1663.5px;
+}
+
+.app .product-card {
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 402.5px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f3f4f6;
+}
+
+.app .image-with-fallback {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-3.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .container-3 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 136px;
+}
+
+.app .paragraph-2 {
+  display: flex;
+  width: 370px;
+  height: 20px;
+  align-items: flex-start;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.app .text-wrapper-4 {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #6a7282;
+  font-size: 14px;
+  letter-spacing: 0.35px;
+  line-height: 20px;
+}
+
+.app .heading-2 {
+  top: 40px;
+  left: 16px;
+  width: 370px;
+  height: 28px;
+  position: absolute;
+  display: flex;
+}
+
+.app .text-wrapper-5 {
+  margin-top: -1px;
+  width: 205px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .container-4 {
+  display: flex;
+  width: 370px;
+  height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  top: 80px;
+  left: 16px;
+}
+
+.app .text {
+  display: flex;
+  width: 62.95px;
+  height: 28px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.app .text-wrapper-6 {
+  margin-right: -9.05px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .button-2 {
+  all: unset;
+  box-sizing: border-box;
+  width: 86.03px;
+  height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 0px 16px;
+  position: relative;
+  background-color: #101828;
+  display: flex;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.app .icon {
+  position: relative;
+  width: 16px;
+  height: 16px;
+}
+
+.app .vector {
+  position: absolute;
+  width: 75.00%;
+  height: 20.83%;
+  top: 79.17%;
+  left: 25.00%;
+}
+
+.app .img {
+  position: absolute;
+  width: 29.17%;
+  height: 20.83%;
+  top: 79.17%;
+  left: 70.83%;
+}
+
+.app .vector-2 {
+  position: absolute;
+  width: 95.62%;
+  height: 95.62%;
+  top: 4.38%;
+  left: 4.38%;
+}
+
+.app .text-2 {
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  height: 24px;
+}
+
+.app .text-wrapper-7 {
+  position: absolute;
+  top: -2px;
+  left: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.app .product-card-2 {
+  top: 0;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-5.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-8 {
+  margin-top: -1px;
+  width: 120px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-3 {
+  display: flex;
+  width: 74.47px;
+  height: 28px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.app .text-wrapper-9 {
+  margin-right: -6.53px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-3 {
+  position: absolute;
+  width: 95.63%;
+  height: 95.62%;
+  top: 4.38%;
+  left: 4.37%;
+}
+
+.app .product-card-3 {
+  top: 562px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-3 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-2.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-10 {
+  margin-top: -1px;
+  width: 188px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-wrapper-11 {
+  margin-right: -8.05px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .product-card-4 {
+  top: 562px;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-4 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-12 {
+  margin-top: -1px;
+  width: 122px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .product-card-5 {
+  top: 1125px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-5 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-13 {
+  margin-top: -1px;
+  width: 203px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .text-wrapper-14 {
+  margin-right: -7.53px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #101828;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-4 {
+  position: absolute;
+  width: 95.62%;
+  height: 95.63%;
+  top: 4.37%;
+  left: 4.38%;
+}
+
+.app .product-card-6 {
+  top: 1125px;
+  left: 426px;
+  display: flex;
+  flex-direction: column;
+  width: 402px;
+  height: 538px;
+  align-items: flex-start;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px -2px #0000001a, 0px 4px 6px -1px #0000001a;
+}
+
+.app .image-with-fallback-6 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 402.5px;
+  background-image: url(./img/image-with-fallback-4.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.app .text-wrapper-15 {
+  margin-top: -1px;
+  width: 173px;
+  height: 28px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #101828;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.app .vector-5 {
+  position: absolute;
+  width: 95.63%;
+  height: 95.63%;
+  top: 4.37%;
+  left: 4.37%;
+}
+
+.app .paragraph-3 {
+  margin-left: 24px;
+  width: 829px;
+  margin-top: 80px;
+  display: flex;
+  background-color: #101828;
+}
+
+.app .p {
+  margin-top: -2px;
+  width: 347px;
+  height: 24px;
+  margin-left: 241.5px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #99a1af;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
